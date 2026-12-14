@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/DebugDash/Scenes/Menu.unity
+    guid: 1c9dbcbc26194d24cb81d25c918211d3
+  - enabled: 1
+    path: Assets/DebugDash/Scenes/Level1.unity
+    guid: a1464f2baf590c14e9c41240465130ed
+  - enabled: 1
+    path: Assets/DebugDash/Scenes/Level2.unity
+    guid: b9cc586431b11db4583114fe002332e4
+  - enabled: 1
+    path: Assets/DebugDash/Scenes/Level3.unity
+    guid: a526b1e892369e746b84bb80024896e6
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
