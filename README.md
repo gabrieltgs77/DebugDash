@@ -93,7 +93,7 @@ docs/                      relatório teórico (PDF) e prints
 - **Autor:** Gabriel Silva de Medeiros
 - **Sprites:** pixel art original, criada para este projeto (gerada por script em Python com a biblioteca Pillow). Nenhum asset de terceiros.
 - **Áudio:** efeitos e trilha originais, sintetizados por script (Python com NumPy). Nenhum áudio de terceiros.
-- **Apoio de IA:** o projeto contou com o apoio do assistente de IA Claude (Anthropic) na geração de código, sprites e sons procedurais e na documentação.
+
 
 ## Documentação
 
