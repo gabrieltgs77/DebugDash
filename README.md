@@ -10,9 +10,9 @@ O data center inteiro caiu! O robô técnico **BIT** foi chamado para consertar 
 
 ## Como baixar e jogar (Windows)
 
-1. Baixe o jogo na aba **Releases** deste repositório: **[Baixar Debug Dash (Windows)](COLE_AQUI_O_LINK_DO_RELEASE)**
+1. Baixe o jogo na aba **Releases** deste repositório: **[Baixar Debug Dash (Windows)](https://github.com/gabrieltgs77/DebugDash/releases/tag/v1.0)**
 2. Extraia o arquivo `.zip`.
-3. Abra o arquivo **DebugDash.exe** (se o Windows avisar sobre "aplicativo desconhecido", clique em *Mais informações* e depois em *Executar assim mesmo*).
+3. Abra o arquivo **Debug Dash.exe** (se o Windows avisar sobre "aplicativo desconhecido", clique em *Mais informações* e depois em *Executar assim mesmo*).
 4. Na tela inicial, aperte **ENTER** para jogar.
 
 ## Controles
